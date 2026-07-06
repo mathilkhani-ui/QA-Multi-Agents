@@ -1,0 +1,57 @@
+# Local tooling and workspace folders
+.agents/
+.codex/
+
+# Generated runtime data
+logs/
+runs/
+memory/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Common local files
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.tmp
+*.pem
+*.key
+*.secret
+*.token
+*.apikey
+*.auth
+*.credentials
+credentials*.json
+secrets*.json
+*.p12
+*.pfx
+*.crt
+*.cer
+.netrc
+.mailrc
+.aws/
+.azure/
+.gcloud/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
